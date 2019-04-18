@@ -1,0 +1,15 @@
+# [Home](/devpendent/website/wiki)
+
+## General
+
+- Contributors
+
+## Tech
+
+- React Hooks
+- Gatsby
+
+## Contributing
+
+- To the project
+- [To this wiki](/devpendent/website/wiki/Contributing-to-this-wiki)
