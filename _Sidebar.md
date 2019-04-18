@@ -2,7 +2,7 @@
 
 ## General
 
-- Contributors
+- [Contributors](/devpendent/website/wiki/Contributors)
 
 ## Tech
 
