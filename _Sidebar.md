@@ -12,4 +12,5 @@
 ## Contributing
 
 - To the project
+  - [Git](/devpendent/website/wiki/Git)
 - [To this wiki](/devpendent/website/wiki/Contributing-to-this-wiki)
