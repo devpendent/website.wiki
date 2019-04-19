@@ -7,7 +7,7 @@
 ## Tech
 
 - React Hooks
-- Gatsby
+- [Gatsby](/devpendent/website/wiki/Gatsby)
 
 ## Contributing
 
