@@ -67,17 +67,17 @@ Special cases and tags:
 
 > Note: We should use merge commit to aggregate multiple commit messages. Commit message usually contains the ticket number in the branch name, so we do not require it in the commit message.
 
-**Good Commit Example**
+#### Good Commit Example
 
-```
+```txt
 [Breaking][new] Use a more secure hashing algo for password :boom:
 
 This may affect services that cache password hash for authentication.
 ```
 
-**Changelog Example**
+#### Changelog Example
 
-```
+```txt
 Changelog for 21st March 2019
 
 [Refactor] Merging Tim’s spaghetti branch
@@ -104,3 +104,9 @@ Further readings:
 https://chris.beams.io/posts/git-commit/
 https://wiki.openstack.org/wiki/GitCommitMessages
 https://gitmoji.carloscuesta.me/
+
+## Git Force Push
+
+> I don't always `push --force`, but when I do, I use `push --force-with-lease`
+
+[`-–force` considered harmful; understanding git’s `-–force-with-lease`](https://blog.developer.atlassian.com/force-with-lease/)
