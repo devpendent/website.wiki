@@ -8,6 +8,7 @@
 
 - React Hooks
 - [Gatsby](/devpendent/website/wiki/Gatsby)
+- [Data Visualization](/devpendent/website/wiki/Data-Visualization)
 
 ## Contributing
 
